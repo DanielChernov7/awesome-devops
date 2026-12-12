@@ -48,6 +48,7 @@ DevOps is the combination of cultural philosophies, practices, and tools that in
 - [Ansible](https://www.ansible.com/) – Simple IT automation and configuration management.
 - [Chef](https://www.chef.io/) – Automate infrastructure, security, and compliance.
 - [SaltStack](https://saltproject.io/) – Infrastructure automation and management.
+- [NoctHost cloud-init generator](https://nocthost.com/tools/cloud-init-generator) - Generate cloud-init user data for a new VM with a sudo user, SSH keys, and packages.
 
 ## Containerization
 
